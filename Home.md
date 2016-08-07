@@ -1,6 +1,3 @@
-echo "# coding-101" >> README.md
-git init
-git add README.md
-git commit -m "first commit"
-git remote add origin https://github.com/maruen123/coding-101.git
-git push -u origin master
+<h2 style="color: red">CatPhotoApp</h2>
+
+<p>Kitty ipsum dolor sit amet, shed everywhere shed everywhere stretching attack your ankles chase the red dot, hairball run catnip eat the grass sniff.</p>
